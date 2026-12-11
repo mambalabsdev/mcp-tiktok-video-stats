@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get TikTok video stats",
     description:
-      "Read public stats for TikTok video or photo posts by URL or post ID. Returns one flat row per post with plays, likes, comments, shares, saves, caption, hashtags, post date, sound, and the author's follower and like totals. Costs 0.0004 USD per post read, 0.0004 USD per post TikTok reports as deleted, private, or missing, plus 0.006 USD per run start. Bot check pages are free rows.",
+      "Read public stats for TikTok video or photo posts by URL or post ID. Returns one flat row per post with plays, likes, comments, shares, saves, engagement rate, plays per follower, caption, hashtags, post date, sound, and the author's follower and like totals. Costs 0.0004 USD per post read, 0.0004 USD per post TikTok reports as deleted, private, or missing, plus 0.006 USD per run start. Bot check pages are free rows.",
     annotations: {
       title: "Get TikTok video stats",
       readOnlyHint: false,
