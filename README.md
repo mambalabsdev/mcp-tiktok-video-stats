@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs TikTok Video Stats actor on Apify. Read public stats for TikTok posts by URL.
 
+![TikTok Video Stats output sample](docs/screenshots/tiktok-video-stats.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
